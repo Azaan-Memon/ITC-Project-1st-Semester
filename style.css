@@ -1,0 +1,149 @@
+/* =================================
+   STUDY TIPS PAGE
+================================= */
+
+
+/* Hero Section */
+
+.tips-hero {
+    background-color: #263B63;
+    color: white;
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.tips-hero h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.tips-hero p {
+    font-size: 17px;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+
+/* Study Section */
+
+.study-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: #263B63;
+    font-weight: bold;
+}
+
+.section-heading p {
+    color: #666;
+    margin-top: 12px;
+}
+
+
+/* Tip Cards */
+
+.tip-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    height: 100%;
+    border: 1px solid #e5eaf2;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(38, 59, 99, 0.12);
+}
+
+.tip-number {
+    background-color: #F0B429;
+    color: #263B63;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.tip-card h4 {
+    color: #263B63;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.tip-card p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* Motivation Section */
+
+.motivation-section {
+    background-color: #263B63;
+    color: white;
+    padding: 65px 20px;
+}
+
+.motivation-section h2 {
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.motivation-section p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.motivation-section .btn {
+    font-weight: bold;
+    padding: 11px 25px;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #192A48;
+    color: white;
+    padding: 30px 15px;
+}
+
+.footer p {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .tips-hero {
+        padding: 60px 15px;
+    }
+
+    .tips-hero h1 {
+        font-size: 32px;
+    }
+
+    .tip-card {
+        padding: 25px;
+    }
+
+}
