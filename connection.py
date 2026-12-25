@@ -1,4 +1,3 @@
-
 #new connetcion file 
 import mysql.connector  # MySQL se connect karne ke liye
 
@@ -8,7 +7,7 @@ def connect():
     return mysql.connector.connect(
         host="localhost",  # Apna PC
         user="root",  # Username
-        password="Newpassword2213",  # Password
+        password="My@612ReNFbR@8g4DOD7Y1@1",  # Password
         database="gpa_portal",  # Database ka naam
     )
 
@@ -63,7 +62,6 @@ def course_averages():
 
     db.close()
 
-
 def add_score():
     db = connect()
     cur = db.cursor()
@@ -93,6 +91,19 @@ def add_score():
         db.close()
         return
 
+    # Check karein ke Student ID aur Course ID database mein hain ya nahi
+    cur.execute("SELECT 1 FROM students WHERE std_id = %s", (std_id,))
+    if not cur.fetchone():
+        print("Error: Yeh Student ID database mein mojood nahi hai!")
+        db.close()
+        return
+
+    cur.execute("SELECT 1 FROM courses WHERE course_id = %s", (course_id,))
+    if not cur.fetchone():
+        print("Error: Yeh Course ID database mein mojood nahi hai! (Sirf 1, 2, ya 3 dalein)")
+        db.close()
+        return
+
     # Pehle se record ho to update, warna insert
     cur.execute(
         "SELECT 1 FROM marks WHERE std_id = %s AND course_id = %s",
@@ -113,6 +124,7 @@ def add_score():
 
     db.commit()  # Save kiya
     db.close()  # Band kiya
+
 
 
 def main():
