@@ -1,6 +1,5 @@
 /* =================================
    STUDY TIPS PAGE
-================================= */
 
 
 /* Hero Section */
@@ -146,4 +145,60 @@
         padding: 25px;
     }
 
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("images/image_1");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.navbar{
+    background-color:#172b4d;
+    color: white;
+    
+}
+.nav-item a{
+    color: white;
+
+}
+
+
+@keyframes slideUp {
+  from {
+    /* invisible in starting */
+    opacity: 0;
+    /* 40px down on y axis */
+    transform: translateY(40px);
+  }
+  to {
+    /* 100% visible */
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card,
+.feature-card {
+  border: 1px solid #e5e7eb;
+  opacity: 0;
+  animation: slideUp 0.7s ease-out forwards;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+/* animation on each card*/
+.feature-card:nth-child(1) { animation-delay: 0.2s; }
+.feature-card:nth-child(2) { animation-delay: 0.4s; }
+.feature-card:nth-child(3) { animation-delay: 0.6s; }
+
+.feature-card { cursor: pointer; }
+
+.feature-card:hover,
+.card:hover {
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+  border-color: #0d6efd;
+}
+
+footer{
+    background-color: #172b4d;
 }
