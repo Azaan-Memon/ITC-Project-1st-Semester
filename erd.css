@@ -1,0 +1,71 @@
+/* Base & Shared Navigation */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fc;
+    color: #26344d;
+}
+
+.navbar {
+    background-color: #172b4d;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    margin: 0 10px;
+    color: white;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #8fb8ff;
+}
+
+/* ERD Page Specific Styles */
+.erd-intro {
+    max-width: 750px;
+}
+
+.erd-component-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.erd-component-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(23, 43, 77, 0.12) !important;
+}
+
+.erd-section-card {
+    border-radius: 12px;
+}
+
+.erd-image {
+    max-width: 100%;
+    height: auto;
+    background-color: #ffffff;
+}
+
+.erd-code-block {
+    overflow-x: auto;
+    font-size: 0.95rem;
+}
+/* Footer */
+.footer {
+    background-color: #172b4d;
+    color: white;
+    padding: 35px 0 20px;
+}
+
+.footer h4 {
+    font-weight: bold;
+}
+
+.footer p {
+    color: #c6d2e4;
+    font-size: 14px;
+}
