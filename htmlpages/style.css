@@ -1,0 +1,416 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F2F6FC;
+    color: #263B63;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-weight: bold;
+}
+
+p {
+    color: #5c667a;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #263B63;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.navbar-nav {
+    align-items: center;
+}
+
+.nav-link {
+    color: white !important;
+    margin: 0 10px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #FFC107 !important;
+}
+
+.navbar-toggler {
+    border-color: white;
+}
+
+/* BUTTONS */
+.btn-primary {
+    background-color: #263B63;
+    border-color: #263B63;
+}
+
+.btn-primary:hover {
+    background-color: #1b2c4b;
+    border-color: #1b2c4b;
+}
+
+.btn-warning {
+    background-color: #FFC107;
+    border-color: #FFC107;
+    color: #263B63;
+    font-weight: bold;
+}
+
+.btn-warning:hover {
+    background-color: #e5aa00;
+    color: #263B63;
+}
+
+/* COMMON SECTION HEADING */
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: #263B63;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    margin-bottom: 0;
+}
+
+/* HOME PAGE */
+.home-hero {
+    background: linear-gradient(120deg, #263B63, #405b88);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home-hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home-hero p {
+    color: white;
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.feature-card {
+    height: 100%;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(38, 59, 99, 0.08);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+
+.feature-card h3 {
+    margin-bottom: 15px;
+}
+
+/* COURSE PAGE */
+.course-hero,
+.tips-hero,
+.erd-page {
+    background: linear-gradient(120deg, #263B63, #405b88);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.course-hero h1,
+.tips-hero h1,
+.erd-page h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.course-hero p,
+.tips-hero p,
+.erd-page p {
+    color: white;
+}
+
+.hero-tag {
+    display: inline-block;
+    background: #FFC107;
+    color: #263B63;
+    padding: 6px 15px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.courses-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.course-card {
+    height: 100%;
+    background: white;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(38, 59, 99, 0.08);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+}
+
+.course-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.course-card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.course-label {
+    display: inline-block;
+    background: #e8eef8;
+    color: #263B63;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+
+/* STUDY TIPS PAGE */
+.study-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.tip-card {
+    height: 100%;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(38, 59, 99, 0.08);
+    transition: 0.3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-6px);
+}
+
+.tip-number {
+    display: inline-block;
+    color: #e5aa00;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.tip-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.motivation-section {
+    background-color: #263B63;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.motivation-section h2 {
+    margin-bottom: 12px;
+}
+
+.motivation-section p {
+    color: white;
+    margin-bottom: 0;
+}
+
+/* ERD PAGE */
+.erd-section-card,
+.erd-component-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(38, 59, 99, 0.08);
+}
+
+.erd-section-card h3,
+.erd-component-card h3 {
+    margin-bottom: 15px;
+}
+
+.erd-component-card {
+    height: 100%;
+}
+
+.erd-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto 0;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #263B63;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.footer p {
+    color: white;
+    margin: 0;
+}
+
+/* AI REGRESSION PAGE */
+
+.ai-hero {
+    background: linear-gradient(120deg, #263B63, #405b88);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.ai-hero h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.ai-hero p {
+    color: white;
+    font-size: 18px;
+}
+
+.ai-intro {
+    background: white;
+    text-align: center;
+    padding: 35px;
+    margin-top: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(38, 59, 99, 0.08);
+}
+
+.ai-intro h2 {
+    margin-bottom: 15px;
+    color: #263B63;
+}
+
+.ai-intro p {
+    max-width: 750px;
+    margin: auto;
+}
+
+.ai-details {
+    display: flex;
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.ai-card {
+    flex: 1;
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(38, 59, 99, 0.08);
+    transition: 0.3s;
+}
+
+.ai-card:hover {
+    transform: translateY(-5px);
+}
+
+.ai-card h3 {
+    color: #263B63;
+    font-size: 21px;
+}
+
+.ai-card p {
+    margin-bottom: 0;
+}
+
+.ai-graph-section {
+    background: white;
+    text-align: center;
+    padding: 35px;
+    margin-bottom: 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(38, 59, 99, 0.08);
+}
+
+.ai-graph-section h2 {
+    color: #263B63;
+    margin-bottom: 12px;
+}
+
+.ai-graph-section img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto 0;
+    border-radius: 10px;
+}
+
+/* AI PAGE RESPONSIVE */
+
+@media (max-width: 768px) {
+    .ai-details {
+        flex-direction: column;
+    }
+
+    .ai-hero h1 {
+        font-size: 30px;
+    }
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .home-hero {
+        padding: 70px 15px;
+    }
+
+    .home-hero h1 {
+        font-size: 32px;
+    }
+
+    .course-hero h1,
+    .tips-hero h1,
+    .erd-page h1 {
+        font-size: 30px;
+    }
+
+    .navbar-nav {
+        align-items: flex-start;
+        padding-top: 10px;
+    }
+
+    .nav-link {
+        margin: 5px 0;
+    }
+}
