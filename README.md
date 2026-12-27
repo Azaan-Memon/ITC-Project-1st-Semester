@@ -18,6 +18,7 @@ A 1st semester group project that combines a website, a MySQL database, a Python
 
 ## Project Structure
 
+```
 ITC-Project-1st-Semester/
 ├── htmlpages/
 │   ├── images/
@@ -33,7 +34,7 @@ ITC-Project-1st-Semester/
 ├── report/                  # Project report
 ├── database.sql             # Tables, sample data and queries
 └── README.md
-
+```
 
 ## Database
 
