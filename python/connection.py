@@ -124,6 +124,19 @@ def add_score():
 
     db.commit()  # Save the changes
     db.close()  # Close the connection
+    
+def add_student():
+    db = connect()
+    cur = db.cursor()
+
+    name = input("Student name: ")
+    reg_no = input("Reg No: ")
+
+    cur.execute("INSERT INTO students (name, reg_no) VALUES (%s, %s)",
+                (name, reg_no))
+    db.commit()
+    print("Student has been added to database", cur.lastrowid)
+    db.close()
 
 
 
@@ -132,7 +145,8 @@ def main():
         print("\n1. View all marks")
         print("2. View course averages")
         print("3. Update score")
-        print("4. Exit")
+        print("4. Add new student")
+        print("5. Exit")
 
         choice = input("Option: ").strip()  #  Read the user's choice
         if choice == "1":
@@ -142,6 +156,8 @@ def main():
         elif choice == "3":
             add_score()
         elif choice == "4":
+            add_student()
+        elif choice == "5":
             print("Bye!")
             break  #  Exit the loop
         else:
